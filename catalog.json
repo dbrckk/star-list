@@ -53810,6 +53810,89 @@
       ],
       "guidanceSource": "inferred",
       "lifecycle": "reference"
+    },
+    {
+      "repo": "0xmaximus/Galaxy-Bugbounty-Checklist",
+      "githubRepositoryId": 372792511,
+      "score": 6.0,
+      "tier": "indexed",
+      "category": "Cybersécurité",
+      "domain": "cybersecurity",
+      "capabilities": [
+        "bug",
+        "bugbounty",
+        "bugbounty-checklist",
+        "bugbounty-reports",
+        "bugbounty-tool",
+        "bugbountytips",
+        "bugbountytricks",
+        "bugcrowd",
+        "bugs",
+        "ethical-hacker",
+        "ethical-hacking",
+        "hackerone"
+      ],
+      "languages": [],
+      "platforms": [],
+      "selfHosted": "unknown",
+      "runtime": [],
+      "resourceLevel": "medium",
+      "integrationComplexity": "medium",
+      "costModel": "unknown",
+      "github": {
+        "stars": 2284,
+        "forks": 472,
+        "openIssues": 0,
+        "archived": false,
+        "disabled": false,
+        "defaultBranch": "main",
+        "license": null,
+        "pushedAt": "2025-10-07T14:03:50Z"
+      },
+      "bestFor": [
+        "Tips and Tutorials for Bug Bounty and also Penetration Tests."
+      ],
+      "avoidWhen": [
+        "automatic installation before license and security checks"
+      ],
+      "guidanceSource": "inferred",
+      "lifecycle": "reference"
+    },
+    {
+      "repo": "garinasset/leak-check",
+      "githubRepositoryId": 1193534101,
+      "score": 6.0,
+      "tier": "indexed",
+      "category": "Autres / à examiner",
+      "domain": "other",
+      "capabilities": [],
+      "languages": [
+        "python"
+      ],
+      "platforms": [],
+      "selfHosted": "unknown",
+      "runtime": [],
+      "resourceLevel": "medium",
+      "integrationComplexity": "medium",
+      "costModel": "unknown",
+      "github": {
+        "stars": 7098,
+        "forks": 737,
+        "openIssues": 4,
+        "archived": false,
+        "disabled": false,
+        "defaultBranch": "main",
+        "license": "MIT",
+        "pushedAt": "2026-04-07T02:54:52Z"
+      },
+      "bestFor": [
+        "厘查 API © 嘉林数据"
+      ],
+      "avoidWhen": [
+        "automatic installation before license and security checks"
+      ],
+      "guidanceSource": "inferred",
+      "lifecycle": "reference"
     }
   ],
   "metadata": {
