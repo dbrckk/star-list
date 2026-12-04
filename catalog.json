@@ -54035,6 +54035,134 @@
       ],
       "guidanceSource": "inferred",
       "lifecycle": "reference"
+    },
+    {
+      "repo": "dizys/t3code-docker",
+      "githubRepositoryId": 1361795815,
+      "score": 6.0,
+      "tier": "indexed",
+      "category": "DevOps / infrastructure",
+      "domain": "devops",
+      "capabilities": [],
+      "languages": [
+        "javascript"
+      ],
+      "platforms": [],
+      "selfHosted": "unknown",
+      "runtime": [],
+      "resourceLevel": "medium",
+      "integrationComplexity": "medium",
+      "costModel": "unknown",
+      "github": {
+        "stars": 58,
+        "forks": 9,
+        "openIssues": 0,
+        "archived": false,
+        "disabled": false,
+        "defaultBranch": "main",
+        "license": "MIT",
+        "pushedAt": "2026-12-04T05:19:15Z"
+      },
+      "bestFor": [
+        "The best way to run T3 Code in Docker. Coding agents, toolchains, a headless browser, and a built-in control panel. Batteries included."
+      ],
+      "avoidWhen": [
+        "automatic installation before license and security checks"
+      ],
+      "guidanceSource": "inferred",
+      "lifecycle": "reference"
+    },
+    {
+      "repo": "maria-rcks/t1code",
+      "githubRepositoryId": 1191874901,
+      "score": 6.0,
+      "tier": "indexed",
+      "category": "Agents / IA / développement",
+      "domain": "ai_agents",
+      "capabilities": [
+        "codex",
+        "coding",
+        "llm",
+        "opentui",
+        "t3code",
+        "tui"
+      ],
+      "languages": [
+        "typescript"
+      ],
+      "platforms": [],
+      "selfHosted": "unknown",
+      "runtime": [],
+      "resourceLevel": "medium",
+      "integrationComplexity": "medium",
+      "costModel": "unknown",
+      "github": {
+        "stars": 561,
+        "forks": 49,
+        "openIssues": 8,
+        "archived": false,
+        "disabled": false,
+        "defaultBranch": "main",
+        "license": "MIT",
+        "pushedAt": "2026-06-03T04:47:30Z"
+      },
+      "bestFor": [
+        "T3Code, but in your terminal"
+      ],
+      "avoidWhen": [
+        "automatic installation before license and security checks"
+      ],
+      "guidanceSource": "inferred",
+      "lifecycle": "reference"
+    },
+    {
+      "repo": "vkpdeveloper/vmbridge",
+      "githubRepositoryId": 1465043231,
+      "score": 6.0,
+      "tier": "indexed",
+      "category": "Autres / à examiner",
+      "domain": "other",
+      "capabilities": [
+        "ai-agents",
+        "bun",
+        "claude-code",
+        "cloud-vm",
+        "codex",
+        "coding-agents",
+        "opencode",
+        "remote-development",
+        "sandbox",
+        "self-hosted",
+        "t3-code",
+        "t3code"
+      ],
+      "languages": [
+        "typescript"
+      ],
+      "platforms": [],
+      "selfHosted": "unknown",
+      "runtime": [],
+      "resourceLevel": "medium",
+      "integrationComplexity": "medium",
+      "costModel": "unknown",
+      "github": {
+        "stars": 64,
+        "forks": 11,
+        "openIssues": 24,
+        "archived": false,
+        "disabled": false,
+        "defaultBranch": "main",
+        "license": "MIT",
+        "pushedAt": "2026-11-30T18:10:37Z"
+      },
+      "bestFor": [
+        "Run T3 Code agents on cloud VMs. One VM per project, asleep when idle, awake on your next message. Self-hosted."
+      ],
+      "avoidWhen": [
+        "automatic installation before license and security checks"
+      ],
+      "guidanceSource": "inferred",
+      "lifecycle": "reference"
     }
   ],
   "metadata": {
