@@ -54199,6 +54199,138 @@
       ],
       "guidanceSource": "inferred",
       "lifecycle": "reference"
+    },
+    {
+      "repo": "elastic/elasticsearch",
+      "githubRepositoryId": 507775,
+      "score": 6.0,
+      "tier": "indexed",
+      "category": "Autres / à examiner",
+      "domain": "other",
+      "capabilities": [
+        "elasticsearch",
+        "java",
+        "search-engine"
+      ],
+      "languages": [
+        "java"
+      ],
+      "platforms": [],
+      "selfHosted": "unknown",
+      "runtime": [],
+      "resourceLevel": "medium",
+      "integrationComplexity": "medium",
+      "costModel": "unknown",
+      "github": {
+        "stars": 79313,
+        "forks": 26190,
+        "openIssues": 6825,
+        "archived": false,
+        "disabled": false,
+        "defaultBranch": "main",
+        "license": "NOASSERTION",
+        "pushedAt": "2026-12-10T09:20:52Z"
+      },
+      "bestFor": [
+        "Free and Open Source, Distributed, RESTful Search Engine"
+      ],
+      "avoidWhen": [
+        "automatic installation before license and security checks"
+      ],
+      "guidanceSource": "inferred",
+      "lifecycle": "reference"
+    },
+    {
+      "repo": "ethanplusai/sellbird",
+      "githubRepositoryId": 1179388779,
+      "score": 6.0,
+      "tier": "indexed",
+      "category": "Productivité",
+      "domain": "productivity",
+      "capabilities": [
+        "ai-agent",
+        "autonomous-agent",
+        "claude",
+        "claude-code",
+        "codex",
+        "cold-email",
+        "email-verification",
+        "grok",
+        "grok-bot",
+        "harvey",
+        "lead-generation",
+        "outreach"
+      ],
+      "languages": [
+        "python"
+      ],
+      "platforms": [],
+      "selfHosted": "unknown",
+      "runtime": [],
+      "resourceLevel": "medium",
+      "integrationComplexity": "medium",
+      "costModel": "unknown",
+      "github": {
+        "stars": 10116,
+        "forks": 2034,
+        "openIssues": 150,
+        "archived": false,
+        "disabled": false,
+        "defaultBranch": "main",
+        "license": "AGPL-3.0",
+        "pushedAt": "2026-12-09T20:56:03Z"
+      },
+      "bestFor": [
+        "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and h"
+      ],
+      "avoidWhen": [
+        "automatic installation before license and security checks"
+      ],
+      "guidanceSource": "inferred",
+      "lifecycle": "reference"
+    },
+    {
+      "repo": "rancher/rancher",
+      "githubRepositoryId": 26337322,
+      "score": 6.0,
+      "tier": "indexed",
+      "category": "DevOps / infrastructure",
+      "domain": "devops",
+      "capabilities": [
+        "cattle",
+        "containers",
+        "docker",
+        "kubernetes",
+        "orchestration",
+        "rancher"
+      ],
+      "languages": [
+        "go"
+      ],
+      "platforms": [],
+      "selfHosted": "unknown",
+      "runtime": [],
+      "resourceLevel": "medium",
+      "integrationComplexity": "medium",
+      "costModel": "unknown",
+      "github": {
+        "stars": 26424,
+        "forks": 3281,
+        "openIssues": 3438,
+        "archived": false,
+        "disabled": false,
+        "defaultBranch": "main",
+        "license": "Apache-2.0",
+        "pushedAt": "2026-12-10T09:03:00Z"
+      },
+      "bestFor": [
+        "Complete container management platform"
+      ],
+      "avoidWhen": [
+        "automatic installation before license and security checks"
+      ],
+      "guidanceSource": "inferred",
+      "lifecycle": "reference"
     }
   ],
   "metadata": {
