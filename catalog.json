@@ -54331,6 +54331,85 @@
       ],
       "guidanceSource": "inferred",
       "lifecycle": "reference"
+    },
+    {
+      "repo": "BrowserMCP/mcp",
+      "githubRepositoryId": 956283541,
+      "score": 6.0,
+      "tier": "indexed",
+      "category": "Productivité",
+      "domain": "productivity",
+      "capabilities": [
+        "browser-automation",
+        "browser-extension",
+        "claude",
+        "cursor",
+        "mcp",
+        "mcp-server"
+      ],
+      "languages": [
+        "typescript"
+      ],
+      "platforms": [],
+      "selfHosted": "unknown",
+      "runtime": [],
+      "resourceLevel": "medium",
+      "integrationComplexity": "medium",
+      "costModel": "unknown",
+      "github": {
+        "stars": 7502,
+        "forks": 617,
+        "openIssues": 14,
+        "archived": false,
+        "disabled": false,
+        "defaultBranch": "main",
+        "license": "Apache-2.0",
+        "pushedAt": "2026-12-16T15:06:40Z"
+      },
+      "bestFor": [
+        "Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser"
+      ],
+      "avoidWhen": [
+        "automatic installation before license and security checks"
+      ],
+      "guidanceSource": "inferred",
+      "lifecycle": "reference"
+    },
+    {
+      "repo": "Minglink/dsh-infinite-gen-n",
+      "githubRepositoryId": 1458020317,
+      "score": 6.0,
+      "tier": "indexed",
+      "category": "Autres / à examiner",
+      "domain": "other",
+      "capabilities": [],
+      "languages": [
+        "javascript"
+      ],
+      "platforms": [],
+      "selfHosted": "unknown",
+      "runtime": [],
+      "resourceLevel": "medium",
+      "integrationComplexity": "medium",
+      "costModel": "unknown",
+      "github": {
+        "stars": 3478,
+        "forks": 760,
+        "openIssues": 0,
+        "archived": false,
+        "disabled": false,
+        "defaultBranch": "main",
+        "license": "NOASSERTION",
+        "pushedAt": "2026-12-17T16:30:49Z"
+      },
+      "bestFor": [
+        "无限N代 v2.8.0 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.3·N2主引擎·插话steer修复·框定分离·22槽位库·25专家编队·11主题知识库）| 340+测试集 · V4.1-Flash 1214实测，求star支持开源分享！有问题有建议欢迎提交PR"
+      ],
+      "avoidWhen": [
+        "automatic installation before license and security checks"
+      ],
+      "guidanceSource": "inferred",
+      "lifecycle": "reference"
     }
   ],
   "metadata": {
