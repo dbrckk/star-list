@@ -54410,6 +54410,55 @@
       ],
       "guidanceSource": "inferred",
       "lifecycle": "reference"
+    },
+    {
+      "repo": "OnlyTerp/TerpPilot",
+      "githubRepositoryId": 1507798467,
+      "score": 6.0,
+      "tier": "indexed",
+      "category": "Agents / IA / développement",
+      "domain": "ai_agents",
+      "capabilities": [
+        "ai-agent",
+        "chatgpt",
+        "claude",
+        "computer-use",
+        "desktop-automation",
+        "llama-cpp",
+        "lm-studio",
+        "local-llm",
+        "mcp",
+        "ollama",
+        "voice-assistant",
+        "windows"
+      ],
+      "languages": [
+        "python"
+      ],
+      "platforms": [],
+      "selfHosted": "unknown",
+      "runtime": [],
+      "resourceLevel": "medium",
+      "integrationComplexity": "medium",
+      "costModel": "unknown",
+      "github": {
+        "stars": 55,
+        "forks": 6,
+        "openIssues": 0,
+        "archived": false,
+        "disabled": false,
+        "defaultBranch": "main",
+        "license": "Apache-2.0",
+        "pushedAt": "2026-12-23T02:01:02Z"
+      },
+      "bestFor": [
+        "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you."
+      ],
+      "avoidWhen": [
+        "automatic installation before license and security checks"
+      ],
+      "guidanceSource": "inferred",
+      "lifecycle": "reference"
     }
   ],
   "metadata": {
