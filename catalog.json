@@ -54495,6 +54495,55 @@
       ],
       "guidanceSource": "inferred",
       "lifecycle": "reference"
+    },
+    {
+      "repo": "ultrasecurity/Storm-Breaker",
+      "githubRepositoryId": 322213362,
+      "score": 6.0,
+      "tier": "indexed",
+      "category": "Cybersécurité",
+      "domain": "cybersecurity",
+      "capabilities": [
+        "browser-exploitation",
+        "credential-harvesting",
+        "cybersecurity",
+        "device-fingerprinting",
+        "ethical-hacking",
+        "geolocation-tracking",
+        "infosec",
+        "mitm-proxy",
+        "offensive-security",
+        "page-cloning",
+        "penetration-testing",
+        "pentesting-tools"
+      ],
+      "languages": [
+        "html"
+      ],
+      "platforms": [],
+      "selfHosted": "unknown",
+      "runtime": [],
+      "resourceLevel": "medium",
+      "integrationComplexity": "medium",
+      "costModel": "unknown",
+      "github": {
+        "stars": 6709,
+        "forks": 2104,
+        "openIssues": 1,
+        "archived": false,
+        "disabled": false,
+        "defaultBranch": "main",
+        "license": null,
+        "pushedAt": "2026-12-01T18:00:40Z"
+      },
+      "bestFor": [
+        "Full-featured Social Engineering Framework with Page Cloning, MITM Proxy, Credential Capture, Session Extraction, and Real-time Monitoring."
+      ],
+      "avoidWhen": [
+        "automatic installation before license and security checks"
+      ],
+      "guidanceSource": "inferred",
+      "lifecycle": "reference"
     }
   ],
   "metadata": {
